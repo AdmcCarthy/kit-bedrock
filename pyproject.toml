@@ -9,4 +9,8 @@ dependencies = []
 dev = ["pillow>=10"]  # scripts/shots.py makes the WebP screenshots
 
 [tool.uv]
+# Managed computers (kit-overlook-operations-center docs/MANAGED_COMPUTER.md): copy from the cache, trust the Windows certificate store, uv-managed Python.
+link-mode = "copy"
+system-certs = true
+python-preference = "managed"
 package = false
